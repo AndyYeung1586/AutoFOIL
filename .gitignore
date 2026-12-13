@@ -1,0 +1,17 @@
+__pycache__/
+*.pyc
+*.pyo
+
+*.egg-info/
+build/
+dist/
+.pytest_cache/
+
+# generated examples
+examples/polar_outputs/*
+!examples/polar_outputs/.gitignore
+examples/figure/*
+!examples/figure/.gitignore
+
+# local-only data collections
+examples/data/SLTE/
